@@ -25,7 +25,7 @@ social_pipeline/
 ## ✅ Fitur
 
 - **REST Countries API**: Data ekonomi Indonesia
-- **TwitterAPI.io**: Mengambil reply tweet tertentu (opini publik)
+- **X**: Mengambil balasan untuk satu tweet. [TwitterAPI.io](https://twitterapi.io/) berhenti beroperasi pada 2026-12-19. Untuk memilih Blipbird, set `SOCIAL_PIPELINE_X_PROVIDER=blipbird` dan `BLIPBIRD_API_KEY` di lingkungan lokal. Hapus kedua variabel untuk mengembalikan konfigurasi lama. Biaya dihitung dari jumlah balasan yang dikembalikan API sebelum batas `max_items` diterapkan.
 - **Instagram (Apify)**: Scraping komentar dari beberapa post publik
 - **YouTube Data API**: Mengambil komentar dari video tertentu
 - **Google Trends**: Data tren pencarian terkait ekonomi Indonesia
